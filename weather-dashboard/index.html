@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="weather-dashboard/styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Weather Dashboard</h1>
+      <p class="muted">Search any city to get current weather and a 5-day forecast (Open‑Meteo)</p>
+    </header>
+
+    <section class="search">
+      <input id="city-input" type="search" placeholder="Enter city name (e.g., London)" />
+      <button id="search-btn">Search</button>
+    </section>
+
+    <section id="results" class="hidden">
+      <div id="current" class="card">
+        <h2 id="location"></h2>
+        <div class="current-row">
+          <div class="temp" id="temp"></div>
+          <div class="summary" id="summary"></div>
+        </div>
+        <div class="meta" id="meta"></div>
+      </div>
+
+      <div id="forecast" class="forecast"></div>
+    </section>
+
+    <section id="error" class="error hidden"></section>
+
+    <footer>
+      <small>Data provided by Open‑Meteo (no API key required). Geocoding via Nominatim.</small>
+    </footer>
+  </main>
+
+  <script src="weather-dashboard/script.js"></script>
+</body>
+</html>
